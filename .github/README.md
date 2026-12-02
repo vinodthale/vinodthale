@@ -31,9 +31,9 @@ I'm a Computational Fluid Dynamics (CFD) researcher passionate about code develo
 - [Google Scholar](https://scholar.google.com/citations?user=oZer2BkAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0000-0003-3414-4427)
 
-## 📈 GitHub Stats
+## 📈 GitHub Activity
 
-![Vinod's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vinodthale&show_icons=true&theme=radical)
+[View my GitHub contributions](https://github.com/vinodthale#js-contribution-activity)
 
 ---
 
